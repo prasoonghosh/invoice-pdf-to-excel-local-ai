@@ -1,0 +1,102 @@
+[
+ {
+  "file": "invoice_01.pdf",
+  "vendor": "Northwind Office Supplies",
+  "invoice_number": "INV-20269313",
+  "date": "2026-04-02",
+  "subtotal": 822.91,
+  "tax": 65.83,
+  "total": 888.74,
+  "n_items": 3
+ },
+ {
+  "file": "invoice_02.pdf",
+  "vendor": "Bluepeak Cloud Services",
+  "invoice_number": "INV-20263028",
+  "date": "2026-04-21",
+  "subtotal": 1989.5,
+  "tax": 159.16,
+  "total": 2148.66,
+  "n_items": 2
+ },
+ {
+  "file": "invoice_03.pdf",
+  "vendor": "Greenleaf Catering Co.",
+  "invoice_number": "INV-20266054",
+  "date": "2026-09-27",
+  "subtotal": 1472.77,
+  "tax": 117.82,
+  "total": 1590.59,
+  "n_items": 4
+ },
+ {
+  "file": "invoice_04.pdf",
+  "vendor": "Summit IT Hardware",
+  "invoice_number": "INV-20269711",
+  "date": "2026-07-25",
+  "subtotal": 3006.84,
+  "tax": 240.55,
+  "total": 3247.39,
+  "n_items": 4
+ },
+ {
+  "file": "invoice_05.pdf",
+  "vendor": "Harbor Print & Design",
+  "invoice_number": "INV-20265919",
+  "date": "2026-09-16",
+  "subtotal": 1970.6,
+  "tax": 157.65,
+  "total": 2128.25,
+  "n_items": 3
+ },
+ {
+  "file": "invoice_06.pdf",
+  "vendor": "Atlas Logistics LLC",
+  "invoice_number": "INV-20263490",
+  "date": "2026-08-14",
+  "subtotal": 5908.92,
+  "tax": 472.71,
+  "total": 6381.63,
+  "n_items": 3
+ },
+ {
+  "file": "invoice_07.pdf",
+  "vendor": "Maple Cleaning Services",
+  "invoice_number": "INV-20266737",
+  "date": "2026-10-16",
+  "subtotal": 3301.5,
+  "tax": 264.12,
+  "total": 3565.62,
+  "n_items": 2
+ },
+ {
+  "file": "invoice_08.pdf",
+  "vendor": "Orbit Software Ltd",
+  "invoice_number": "INV-20268301",
+  "date": "2026-05-23",
+  "subtotal": 8206.45,
+  "tax": 656.52,
+  "total": 8862.97,
+  "n_items": 4
+ },
+ {
+  "file": "invoice_09.pdf",
+  "vendor": "Crescent Electric",
+  "invoice_number": "INV-20265709",
+  "date": "2026-03-24",
+  "subtotal": 2023.01,
+  "tax": 161.84,
+  "total": 2184.85,
+  "n_items": 3
+ },
+ {
+  "file": "invoice_10.pdf",
+  "vendor": "Pinecrest Furniture",
+  "invoice_number": "INV-20265552",
+  "date": "2026-03-27",
+  "subtotal": 1833.2,
+  "tax": 146.66,
+  "total": 1979.86,
+  "n_items": 2
+ }
+]
